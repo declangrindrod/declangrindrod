@@ -6,4 +6,4 @@ Researching how physiology shapes decision-making in high-performance and extrem
 
 **Tools:** Python · R · Unity
 
-[declangrindrod.com](https://declangrindrod.com)
+[declangrindrod.com](https://declangrindrod.com) · [LinkedIn](https://www.linkedin.com/in/declangrindrod/)
